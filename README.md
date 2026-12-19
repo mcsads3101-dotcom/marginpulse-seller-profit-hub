@@ -1,6 +1,6 @@
 # MarginPulse – Seller Profit Hub (2026)
 
-**Live Web App:** [https://seller-profit-hub.vercel.app/](https://seller-profit-hub.vercel.app/)
+**Live Web App:** [MarginPulse – Seller Profit Hub](https://seller-profit-hub.vercel.app/)
 
 A free, zero-signup web toolkit that helps online sellers calculate real net profit, fee stacking, and break-even list prices under 2026 marketplace fee rules.
 
@@ -16,3 +16,4 @@ A free, zero-signup web toolkit that helps online sellers calculate real net pro
 - 100% client-side calculations (no login or paywall)
 - Instant reverse-pricing from target net profit
 - Updated for 2026 marketplace fee structures
+ - **Notes & Guides:** [Substack – MarginPulse 2026 Marketplace Fees](https://numlock001.substack.com/)
